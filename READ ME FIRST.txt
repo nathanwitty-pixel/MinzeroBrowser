@@ -1,0 +1,69 @@
+﻿MINZERO BROWSER
+===============
+
+A small, quiet web browser for Windows, made to replace Zen. It is a Windows
+version of "Search" (the Mac browser by Office Commun), built on the Microsoft
+Edge engine that already comes with Windows 11.
+
+STARTING IT
+  Double-click MinzeroBrowser.exe. The first time, it offers to bring everything over
+  from Zen: your workspaces (as spaces, with their colours), Essentials, pinned
+  and open tabs, bookmarks and history. Zen is not changed.
+
+  To make it your default browser: Settings (gear, bottom left) > General >
+  "Make Minzero Browser my default browser", then click "Set default" in the Windows
+  page that opens.
+
+WHAT IT NEEDS
+  Windows 10 or 11, the Microsoft Edge WebView2 Runtime (already on Windows 11)
+  and the .NET 8 Desktop Runtime. If .NET is missing, Windows shows a download
+  link the first time you start it.
+
+WHAT IT DOES
+  - Tabs down the left. Essentials (the icon tiles) are shared by every space;
+    pinned tabs and open tabs belong to the space you're in.
+  - Spaces, like Zen's workspaces: the dots at the bottom. Right-click one to
+    rename it, give it an emoji or change its colour. Ctrl+Alt+1-9 switches.
+  - Split view: Ctrl+Alt+N, or right-click a tab > "Split with current tab".
+  - One field for everything: Ctrl+T new tab, Ctrl+L go somewhere, Ctrl+K find
+    an open tab.
+  - Ad and tracker blocker, on by default. The shield in the address field turns
+    it off for one site if that site breaks.
+  - Reading mode (Ctrl+Shift+R), hide anything on a site for good
+    (Ctrl+Shift+H), float a video (Ctrl+Shift+P), private tab (Ctrl+Shift+N).
+  - Glance: Alt+click a link to see it over the page without opening a tab.
+    Esc closes it; the buttons at the top open it as a tab or beside the page.
+  - Chrome and Edge extensions: open the extension's page in the Chrome Web
+    Store or Edge Add-ons and press the purple "Add to Minzero" button. They
+    update themselves once a week.
+  - Sync between your two PCs: Settings > Sync > "Use OneDrive" on both PCs.
+    Spaces, pinned tabs, Essentials, bookmarks and history stay the same on both.
+  - Sync with Firefox: Settings > Sync, "Link" a Firefox, Zen or Waterfox profile
+    that's signed in to your Firefox account. Its bookmarks and history come in,
+    and the tabs open on your phone and other PCs show under "Tabs from other
+    devices" (the phone button at the bottom, or Ctrl+Shift+Y).
+  - Unused tabs go to sleep to save memory, and wake when you click them.
+  - Every shortcut is listed in Settings > Shortcuts.
+
+STAYING SAFE
+  - Secure connections only: sites open as https://. A site without a secure
+    version shows a warning first (Settings > Privacy and ads).
+  - Encrypted DNS: Settings > Privacy and ads > "Turn on encrypted DNS". Windows
+    asks for permission, because it applies to the whole PC. "Undo" switches it
+    back. If a hotel or airport Wi-Fi login won't open, press Undo, sign in,
+    then turn it on again.
+  - Sync is encrypted with a passphrase you choose. Use the same passphrase on
+    both PCs. OneDrive only ever holds scrambled files.
+  - Updates are signed. Minzero only installs an update carrying the signature
+    from the release key on your PC.
+  - Extensions only install after you say yes, and only from the Chrome Web
+    Store or Edge Add-ons.
+
+YOUR DATA
+  Tabs, spaces, bookmarks, history and settings:  %APPDATA%\MinzeroBrowser
+  Website data, cookies, saved passwords:          %LOCALAPPDATA%\MinzeroBrowser
+  Nothing is sent anywhere except the pages you open, and one check a day for
+  a newer Minzero Browser on GitHub (can be turned off in Settings > Updates).
+
+SOURCE
+  C:\Users\jonat\Downloads\projects done by jonathan\MinzeroBrowser

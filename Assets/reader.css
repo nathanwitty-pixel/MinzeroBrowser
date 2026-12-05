@@ -1,0 +1,18 @@
+:root { color-scheme: light dark; --bg: #fbfaf7; --fg: #22211f; --muted: #6f6b64; --link: #4b3fc4; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1b1b1e; --fg: #e6e4df; --muted: #9b978f; --link: #a99cff; } }
+html { background: var(--bg); }
+body { margin: 0; padding: 56px 20px 120px; color: var(--fg); background: var(--bg);
+  font: 20px/1.65 Georgia, "Iowan Old Style", "Palatino Linotype", serif; }
+article { max-width: 680px; margin: 0 auto; }
+h1 { font: 700 2.1em/1.15 "Segoe UI", system-ui, sans-serif; margin: 0 0 .4em; letter-spacing: -.01em; }
+h2, h3, h4 { font-family: "Segoe UI", system-ui, sans-serif; line-height: 1.25; margin: 1.6em 0 .5em; }
+.sw-byline { font: 15px "Segoe UI", system-ui, sans-serif; color: var(--muted); margin-bottom: 2.2em; }
+.sw-byline a { color: inherit; }
+a { color: var(--link); }
+img, video, figure, svg { max-width: 100%; height: auto; border-radius: 6px; }
+figure { margin: 1.6em 0; } figcaption { font-size: .75em; color: var(--muted); margin-top: .5em; }
+blockquote { margin: 1.4em 0; padding-left: 1em; border-left: 3px solid var(--muted); color: var(--muted); }
+pre, code { font: .8em Consolas, "Cascadia Code", monospace; } pre { overflow: auto; padding: 1em; background: rgba(127,127,127,.12); border-radius: 6px; }
+table { border-collapse: collapse; font-size: .85em; } td, th { border: 1px solid rgba(127,127,127,.3); padding: .3em .6em; }
+.sw-exit { position: fixed; top: 14px; right: 18px; font: 13px "Segoe UI", sans-serif; color: var(--muted);
+  background: rgba(127,127,127,.12); border: 0; border-radius: 6px; padding: 6px 10px; cursor: pointer; }

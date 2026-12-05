@@ -1,0 +1,10 @@
+bin/
+obj/
+publish/
+*.exe
+upstream/
+.vs/
+*.user
+
+# Empty leftover repo, not part of Minzero
+/browser/

@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>MinzeroBrowser</AssemblyName>
+    <RootNamespace>Minzero</RootNamespace>
+    <ApplicationIcon>Assets\icon.ico</ApplicationIcon>
+    <Version>0.1.0</Version>
+    <Product>Minzero Browser</Product>
+    <Description>A small, quiet browser for Windows</Description>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- the Mac original, kept for reference only -->
+    <Compile Remove="upstream/**" />
+    <None Remove="upstream/**" />
+    <Page Remove="upstream/**" />
+    <Content Remove="upstream/**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ApplicationDefinition Include="src\App.xaml" />
+    <Page Remove="src\App.xaml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\readability.js" LogicalName="readability.js" />
+    <EmbeddedResource Include="Assets\reader.css" LogicalName="reader.css" />
+    <EmbeddedResource Include="Assets\zap.js" LogicalName="zap.js" />
+    <Resource Include="Assets\icon.ico" />
+    <Resource Include="Assets\codicon.ttf" />
+    <EmbeddedResource Include="Assets\anime.min.js" LogicalName="anime.min.js" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.2903.40" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.11" />
+    <PackageReference Include="K4os.Compression.LZ4" Version="1.3.8" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0" />
+  </ItemGroup>
+
+</Project>
